@@ -8,7 +8,7 @@ An opposing Necromancer can easily control the Skeleton, forcing him to attack a
 An allied Necromancer can just as easily control the Skeleton, having him perform actions during the Necromancer's turn, as well as easily raise him again if he has been defeated.
 
 # Features
-As he has no blood vessels, a brain and is basically already dead, the Undead Mercenary is immune to status effects such as Bleed, Poison, Disarmed and Beheaded.
+As he has no blood vessels, a brain and is basically already dead, the Undead Mercenary is immune to status effects such as Bleed and Poison, and being Disarmed and Beheaded will only inflict stun on him, instead of severe bleed or instant death.
 He also revives automatically at low/medium health after 10 turns have passed. The Necromancer can raise him immediately at full health.
 
 # Defects
