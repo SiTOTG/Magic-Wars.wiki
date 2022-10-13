@@ -28,7 +28,7 @@ Increases by 1 the number of Repair stacks received when an ally uses the "Emerg
 "_Night Patrolman online. Systems: Functional. Resuming operations._ **Halt criminals!**"
 Cost 1 point.
 
-1* Narrow Pathways Movement Module - 
+## Narrow Pathways Movement Module - 
 Originally designed to infiltrate hideouts or meeting locations, there is use in dividing and conquering, such as having a pair of legs alerting the authorities for backup while holding onto a perp.
 Allows the Golem to divide into two (each part has half of the maximum and current HP) while it is binding someone.
 Cost 1 point.
